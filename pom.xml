@@ -40,7 +40,13 @@
     <!-- 依赖声明 -->
     <dependencyManagement>
         <dependencies>
-
+            <!-- 养老项目专用模块 -->
+            <dependency>
+                <groupId>com.xhzb</groupId>
+                <artifactId>xhzb-nursing-platform</artifactId>
+                <version>${xhzb.version}</version>
+            </dependency>
+            
             <!-- 覆盖SpringFramework的依赖配置-->
             <dependency>
                 <groupId>org.springframework</groupId>
@@ -228,6 +234,7 @@
         <module>xhzb-quartz</module>
         <module>xhzb-generator</module>
         <module>xhzb-common</module>
+        <module>xhzb-nursing-platform</module>
     </modules>
     <packaging>pom</packaging>
 
