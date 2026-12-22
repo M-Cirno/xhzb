@@ -40,6 +40,12 @@
     <!-- 依赖声明 -->
     <dependencyManagement>
         <dependencies>
+            <!-- 养老项目专用模块 -->
+            <dependency>
+                <groupId>com.xhzb</groupId>
+                <artifactId>xhzb-nursing-platform</artifactId>
+                <version>${xhzb.version}</version>
+            </dependency>
 
             <!-- 覆盖SpringFramework的依赖配置-->
             <dependency>
@@ -218,6 +224,14 @@
                 <version>${xhzb.version}</version>
             </dependency>
 
+            <!--仅用于 dependencyManagement 标签内，专门用来导入别人的 BOM 版本管理清单，统一管控依赖版本，不会真正引入 jar 包。-->
+            <dependency>
+                <groupId>org.springframework.ai</groupId>
+                <artifactId>spring-ai-bom</artifactId>
+                <version>1.1.2</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
         </dependencies>
     </dependencyManagement>
 
@@ -228,6 +242,7 @@
         <module>xhzb-quartz</module>
         <module>xhzb-generator</module>
         <module>xhzb-common</module>
+        <module>xhzb-nursing-platform</module>
     </modules>
     <packaging>pom</packaging>
 

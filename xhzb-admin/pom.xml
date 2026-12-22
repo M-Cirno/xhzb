@@ -16,7 +16,12 @@
     </description>
 
     <dependencies>
-
+        <!-- 养老模块 -->
+        <dependency>
+            <groupId>com.xhzb</groupId>
+            <artifactId>xhzb-nursing-platform</artifactId>
+        </dependency>
+        
         <!-- spring-boot-devtools -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
